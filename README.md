@@ -1,4 +1,4 @@
-# Birthday-surprise# Atika Birthday Website
+# Atika Birthday Website
 
 A romantic birthday surprise website for Atika, made by Jimmat with HTML, CSS and JavaScript.
 

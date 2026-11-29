@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f3cdea">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Secret For Atika ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- ============ SECRET LOCK SCREEN ============ -->
+  <div class="lock" id="lock" role="dialog" aria-modal="true" aria-label="Secret lock screen">
+    <div class="lock-blur" aria-hidden="true"></div>
+    <div class="lock-photo" aria-hidden="true"></div>
+    <div class="lock-tint" aria-hidden="true"></div>
+    <div class="lock-float" id="lockFloat" aria-hidden="true"></div>
+
+    <!-- twinkling stars & rotating hearts -->
+    <div class="lock-sparkles" aria-hidden="true">
+      <span class="sp sp1">✦</span><span class="sp sp2">✧</span><span class="sp sp3">✦</span>
+      <span class="sp sp4">✧</span><span class="sp sp5">✦</span><span class="sp sp6">✧</span>
+      <span class="sp spin h1">♥</span><span class="sp spin h2">♡</span><span class="sp spin h3">♥</span>
+    </div>
+
+    <!-- your stickers (cut-out PNGs) -->
+    <div class="lock-stickers" aria-hidden="true">
+      <img class="stk k-web"     src="assets/stickers/spiderweb-heart.webp" alt="">
+      <img class="stk k-cry"     src="assets/stickers/crying-heart.webp"    alt="">
+      <img class="stk k-hearts"  src="assets/stickers/hearts-buddy.webp"    alt="">
+      <img class="stk k-bouquet" src="assets/stickers/cat-bouquet.webp"   alt="">
+      <img class="stk k-cat"     src="assets/stickers/cat-heart.webp"       alt="">
+      <img class="stk k-bear x-desk"  src="assets/stickers/polar-bear.webp"    alt="">
+      <img class="stk k-acat x-desk"  src="assets/stickers/A-thought.webp"         alt="">
+      <img class="stk k-hug x-desk"   src="assets/stickers/hug-couple.webp"    alt="">
+      <img class="stk k-rose x-desk"  src="assets/stickers/rose-bunny.webp"    alt="">
+      <img class="stk k-spidey"  src="assets/stickers/spiderman-bouquet.webp"  alt="">
+    </div>
+
+    <h1 class="lock-title">A Secret For You<small>Atika ♡</small></h1>
+
+    <div class="lock-stage" id="lockStage">
+      <button class="lock-btn" id="lockBtn" type="button" aria-label="Tap the lock to open it">
+        <span class="aura" aria-hidden="true"></span>
+        <svg viewBox="0 0 120 140" class="padlock" aria-hidden="true">
+          <defs>
+            <linearGradient id="lkBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffb3d6"/><stop offset=".55" stop-color="#f27fb9"/><stop offset="1" stop-color="#b07ae8"/>
+            </linearGradient>
+            <linearGradient id="lkShackle" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff7fc"/><stop offset="1" stop-color="#e9c9ee"/>
+            </linearGradient>
+          </defs>
+          <g class="shackle">
+            <path d="M33 66 V44 a27 27 0 0 1 54 0 V66" fill="none" stroke="url(#lkShackle)" stroke-width="12" stroke-linecap="round"/>
+          </g>
+          <rect x="14" y="62" width="92" height="70" rx="20" fill="url(#lkBody)"/>
+          <rect x="14" y="62" width="92" height="70" rx="20" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+          <path d="M26 74 q34 -12 68 0" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+          <path class="keyheart" d="M60 111 C46 101 45 88 53 86 C57 85 60 88 60 90 C60 88 63 85 67 86 C75 88 74 101 60 111 Z" fill="#fff"/>
+        </svg>
+      </button>
+      <p class="lock-hint" id="lockHint">Tap the lock to open ✨</p>
+
+      <div class="lock-panel" id="lockPanel">
+        <label class="panel-label" for="pin0">Enter the secret code</label>
+        <div class="pin" id="pin" role="group" aria-label="4 digit secret code">
+          <input id="pin0" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 1">
+          <input id="pin1" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 2">
+          <input id="pin2" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 3">
+          <input id="pin3" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="Digit 4">
+        </div>
+        <button class="unlock-btn" id="unlockBtn" type="button">Unlock 💗</button>
+        <p class="lock-msg" id="lockMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ THE BIRTHDAY SURPRISE ============ -->
+  <div id="site" class="site-wrap" hidden>
+    <div class="background-hearts" id="hearts"></div>
+    <div class="bg-sparkles" aria-hidden="true">
+      <span class="sp sp1">✦</span><span class="sp sp2">✧</span><span class="sp sp3">✦</span><span class="sp sp4">✧</span>
+    </div>
+
+    <header>
+      <div class="logo">A LITTLE GIFT <span>♡</span></div>
+      <div class="date">13 · 12 · 2026</div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <img class="deco d-tr" src="assets/stickers/hearts-buddy.webp" alt="" aria-hidden="true">
+        <img class="deco d-bl" src="assets/stickers/birthday-bouquet.webp" alt="" aria-hidden="true">
+        <img class="deco d-tl" src="assets/stickers/A-thought.webp" alt="" aria-hidden="true">
+        <img class="deco d-br" src="assets/stickers/envelope.webp" alt="" aria-hidden="true">
+
+        <div class="eyebrow">✧ MADE WITH LOVE, JUST FOR YOU ✧</div>
+
+        <h1>Happy Birthday,<br><span>Dear Atika!</span></h1>
+
+        <p class="intro">
+          Today is all about you. I have something special
+          waiting for you. Open it with a smile. ♡
+        </p>
+
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-icon" aria-hidden="true"><span class="letter-emoji">💌</span><span class="letter-sparkle">✨</span></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="heart-seal">♥</div>
+        </div>
+
+        <button class="main-btn" id="openLetter">
+          Open Your Little Surprise ✨
+        </button>
+
+        <p class="tiny-text">A little surprise from Jimmat ♡</p>
+        <div class="hero-emoji-row" aria-label="Flowers, hearts and sparkle">🌷 💗 🦋 ✨ 🌸</div>
+      </section>
+
+      <section class="letter-section hidden" id="letterSection">
+        <img class="deco d-tl" src="assets/stickers/spiderweb-heart.webp" alt="" aria-hidden="true">
+        <img class="deco d-tr" src="assets/stickers/crying-heart.webp" alt="" aria-hidden="true">
+
+        <div class="eyebrow">✧ A LETTER FROM MY HEART ✧</div>
+        <h2>Dear <span>Atika</span> ♡</h2>
+
+        <article class="letter-card">
+          <div class="letter-decoration">🌷</div>
+
+          <h3>To Someone Who Became Special</h3>
+
+          <p>Happy Birthday, Atika! ❤️</p>
+
+          <p>
+            I don't know how to put all my feelings into words,
+            but today I want to tell you something from my heart.
+          </p>
+
+          <p>
+            Maybe we haven't known each other for years.
+            Maybe it's only been a few months. But sometimes,
+            a person doesn't need a lifetime to become special.
+            A few conversations, little moments and beautiful
+            feelings can make someone important.
+          </p>
+
+          <p>
+            I'm genuinely happy that I got to know you.
+            I hope your life is always filled with happiness,
+            success, laughter and beautiful surprises.
+          </p>
+
+          <p>
+            I don't know what the future holds, but I hope
+            we get to create many more lovely memories together.
+          </p>
+
+          <p>
+            Never stop smiling, never stop dreaming,
+            and always remember that you deserve beautiful things.
+          </p>
+
+          <h3 class="final-message">
+            You are someone I'm truly glad to have met. ❤️
+          </h3>
+
+          <p class="signature">
+            With a little extra love,<br>
+            <strong>Jimmat ♡</strong>
+          </p>
+        </article>
+
+        <button class="main-btn" id="showGift">
+          There's More For You 🎁
+        </button>
+      </section>
+
+      <section class="gift-section hidden" id="giftSection">
+        <img class="deco d-tl" src="assets/stickers/cat-bouquet.webp" alt="" aria-hidden="true">
+        <img class="deco d-tr" src="assets/stickers/cat-heart.webp" alt="" aria-hidden="true">
+
+        <div class="eyebrow">✧ SOMETHING SPECIAL ✧</div>
+        <h2>A Gift For <span>Atika</span></h2>
+
+        <div class="gift-box" id="giftBox">
+          <div class="gift-lid"></div>
+          <div class="gift-body"></div>
+          <div class="gift-ribbon"></div>
+          <div class="gift-bow">🎀</div>
+        </div>
+
+        <button class="main-btn" id="unwrap">
+          Open Your Gift 🎁
+        </button>
+
+        <div id="giftMessage" class="gift-message hidden">
+          <div class="big-heart">💗</div>
+          <h2>Happy Birthday, Atika!</h2>
+          <p>
+            May every new day bring you more happiness,
+            beautiful opportunities and reasons to smile.
+          </p>
+          <p class="pink-text">
+            You deserve all the lovely things in this world. ♡
+          </p>
+        </div>
+        <div class="sticker-row" aria-hidden="true"><img src="assets/stickers/polar-bear.webp" alt=""><img src="assets/stickers/pixel-heart.webp" alt=""><img src="assets/stickers/rose-bunny.webp" alt=""></div>
+      </section>
+
+      <section class="cake-section hidden" id="cakeSection">
+        <img class="deco d-tl" src="assets/stickers/cat-party.webp" alt="" aria-hidden="true">
+        <img class="deco d-tr" src="assets/stickers/cake-buddy.webp" alt="" aria-hidden="true">
+
+        <div class="eyebrow">✧ MAKE A WISH ✧</div>
+        <h2>A Cake Just <span>For You</span></h2>
+
+        <div class="cake">
+          <div class="candle">
+            <div class="flame" id="flame"></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+        </div>
+
+        <p>Close your eyes and make a beautiful wish. ✨</p>
+
+        <button class="main-btn" id="blowCandle">
+          Blow Your Candle 🕯️
+        </button>
+
+        <p id="candleMessage" class="tiny-text"></p>
+        <div class="sticker-row" aria-hidden="true"><img src="assets/stickers/hug-couple.webp" alt=""><img src="assets/stickers/growing-heart.webp" alt=""><img src="assets/stickers/cat-paws.webp" alt=""></div>
+      </section>
+
+      <section class="music-card" id="musicCard">
+        <div class="eyebrow">✧ A SONG JUST FOR YOU ✧</div>
+        <h2>Press Play, <span>Atika</span> 🎧</h2>
+        <p class="music-description">A little melody is already waiting for you here. Press play whenever you like. ♡</p>
+
+        <div class="wave-player" id="wavePlayer">
+          <button class="wp-play" id="playBtn" type="button" aria-label="Play song">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l12-7.2a1 1 0 0 0 0-1.72l-12-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="4.5" width="4.6" height="15" rx="1.5"/><rect x="13.9" y="4.5" width="4.6" height="15" rx="1.5"/></svg>
+          </button>
+          <canvas id="waveCanvas" aria-label="Song waveform. Tap to jump."></canvas>
+        </div>
+        <div class="wave-times"><span id="timeNow">0:00</span><span id="timeTotal">0:45</span></div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="eyebrow">✧ LITTLE MEMORIES ✧</div>
+        <h2>Cute Moments <span>For You</span></h2>
+        <p class="music-description">Swipe through a few things that made me think of you. Tap a picture to see it bigger. ♡</p>
+        <div class="gallery" id="galleryTrack">
+          <figure class="polaroid" style="--tilt:-2.5deg"><img src="assets/photos/sky-heart.webp" alt="Two cartoon lovers making a heart with their hands" loading="lazy"><figcaption>Hearts in the sky ♡</figcaption></figure>
+          <figure class="polaroid" style="--tilt:2deg"><img src="assets/photos/kiss-marks.webp" alt="A cartoon couple, kisses all over his face" loading="lazy"><figcaption>Infinite 💋</figcaption></figure>
+          <figure class="polaroid" style="--tilt:-1.5deg"><img src="assets/photos/garden.webp" alt="A flower being tucked in her hair in a sunny garden" loading="lazy"><figcaption>A flower for you 🌸</figcaption></figure>
+          <figure class="polaroid" style="--tilt:2.5deg"><img src="assets/photos/cat-love.webp" alt="A fluffy cat making a heart with its paws" loading="lazy"><figcaption>Sending all my love</figcaption></figure>
+          <figure class="polaroid" style="--tilt:-2deg"><img src="assets/photos/hug-night.webp" alt="A happy cartoon couple hugging" loading="lazy"><figcaption>Happy faces only ✨</figcaption></figure>
+          <figure class="polaroid" style="--tilt:1.5deg"><img src="assets/photos/zootopia.webp" alt="A fox and a bunny taking a selfie" loading="lazy"><figcaption>Best partners 🦊🐰</figcaption></figure>
+          <figure class="polaroid" style="--tilt:-2.5deg"><img src="assets/photos/forest.webp" alt="A cartoon couple walking through a green forest" loading="lazy"><figcaption>Always by your side</figcaption></figure>
+          <figure class="polaroid" style="--tilt:2deg"><img src="assets/photos/scared.webp" alt="A funny scared cartoon pair holding on tight" loading="lazy"><figcaption>always loved 🙈</figcaption></figure>
+          <figure class="polaroid" style="--tilt:-1.5deg"><img src="assets/photos/cat-hats.webp" alt="Two kittens in cute hats" loading="lazy"><figcaption>Us, but cuter 🐱</figcaption></figure>
+        </div>
+        <p class="tiny-text swipe-hint">‹ swipe ›</p>
+        <div class="sticker-row" aria-hidden="true"><img src="assets/stickers/heart-hands.webp" alt=""><img src="assets/stickers/dashed-heart.webp" alt=""><img src="assets/stickers/spiderman-bouquet.webp" alt=""></div>
+      </section>
+
+      <section class="countdown-section">
+        <img class="deco d-tl" src="assets/stickers/A-thought.webp" alt="" aria-hidden="true">
+        <img class="deco d-tr" src="assets/stickers/polar-bear.webp" alt="" aria-hidden="true">
+        <div class="eyebrow">✧ A SPECIAL DAY ✧</div>
+        <h2 id="countTitle">Counting Down To <span>Atika's Day</span></h2>
+
+        <div class="countdown">
+          <div><strong id="days">00</strong><small>Days</small></div>
+          <div><strong id="hours">00</strong><small>Hours</small></div>
+          <div><strong id="minutes">00</strong><small>Minutes</small></div>
+          <div><strong id="seconds">00</strong><small>Seconds</small></div>
+        </div>
+        <p class="tiny-text" id="countNote">Until 13 December 2026 ♡</p>
+      </section>
+
+
+      <section class="ending">
+        <div class="eyebrow">✧ ONE LAST THING ✧</div>
+        <h2>Stay Happy,<br><span>Dear Atika.</span></h2>
+        <p>
+          Some people enter our lives unexpectedly
+          and make ordinary moments feel special.
+        </p>
+        <p class="ending-signature">Forever wishing you happiness — Jimmat ♡</p>
+        <img class="ending-sticker" src="assets/stickers/cat-party.webp" alt="A cat in a party hat with heart balloons, a cake and roses">
+        <div class="sticker-row" aria-hidden="true">
+          <img src="assets/stickers/cat-bouquet.webp" alt="">
+          <img src="assets/stickers/mending-heart.webp" alt="">
+          <img src="assets/stickers/pixel-cats.webp" alt="">
+          <img src="assets/stickers/love-you-buddy.webp" alt="">
+          <img src="assets/stickers/A-thought.webp" alt="">
+          <img src="assets/stickers/couple-bouquet.webp" alt="">
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Made with ♡ by Jimmat
+      <p>Especially for Atika · 13 December</p>
+    </footer>
+
+    <button class="music-btn" id="musicBtn" type="button" aria-label="Play song" title="Play / pause song">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>
+    </button>
+    <button class="top-btn" id="topBtn" type="button" aria-label="Back to top" title="Back to top">↑</button>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" type="button" aria-label="Close picture">✕</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- the song is part of the website: 02:50 → end (about 45 seconds) -->
+  <audio id="song" src="assets/audio/song.mp3" preload="auto" playsinline></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
